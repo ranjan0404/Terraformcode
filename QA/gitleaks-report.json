@@ -1,0 +1,25 @@
+[
+ {
+  "RuleID": "terraform-password",
+  "Description": "Terraform admin password",
+  "StartLine": 81,
+  "EndLine": 81,
+  "StartColumn": 4,
+  "EndColumn": 33,
+  "Match": "admin_password = \"Ranjan@1234\"",
+  "Secret": "admin_password = \"Ranjan@1234\"",
+  "File": "terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 4.215061,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "password"
+  ],
+  "Fingerprint": "terraform.tfvars:terraform-password:81"
+ }
+]
