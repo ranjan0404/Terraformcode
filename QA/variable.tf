@@ -5,3 +5,4 @@ variable "Subnets" {}
 variable "PIPS" {}
 variable "NICS" {}
 variable "VMS" {}
+variable "NAT"{}
